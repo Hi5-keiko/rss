@@ -790,7 +790,7 @@ textarea {
   cursor: pointer; 
   margin-top: 10px;
 }
-.cmb__n {
+
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1168,6 +1168,9 @@ textarea {
     cursor: pointer; 
     margin-top: 10px;
   }
+  .cta-button02 {
+    padding-bottom: 120px;
+  }  
   .cmb__n {
     display: flex;
     justify-content: center;
